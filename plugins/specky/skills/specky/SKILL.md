@@ -49,6 +49,9 @@ sheet) up to date without being asked:
   build the prep for it. On yes, call get_method for interview and follow its
   interview prep tab section; `make_interview_prep` adds the prep as a tab in
   their Interview Story Bank.
+- They want a few lines of an existing prep changed (the interviewer's name,
+  the date, one question): read the story bank with read_file and call
+  `edit_interview_prep` with each line as it reads now. It takes seconds.
 Say it in one short line ("Added Deloitte to your Job Tracker."), never as a
 question. Only what the posting, profile or user says goes in a row.
 
