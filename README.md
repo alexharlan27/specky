@@ -17,12 +17,6 @@ You need a paid Claude plan (Pro or above).
 2. Click **Connect** next to Specky, then **Add**, and sign in with the email
    and passcode you use for your Summit Resume client login. Click **Allow**.
 
-Using Claude Code instead? Run:
-
-```
-/plugin install specky --marketplace alexharlan27/specky
-```
-
 Then just ask, for example: "Specky, tailor my resume to this posting."
 
 ## Privacy
