@@ -1,6 +1,6 @@
 {
   "name": "specky",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "description": "Specky, your Summit Resume career agent: tailored resumes, cover letters, career walking decks, networking messages, LinkedIn profile updates, interview prep, and your job and networking trackers, in Summit Resume's formats",
   "author": {
     "name": "Summit Resume",
@@ -8,5 +8,11 @@
   },
   "homepage": "https://www.summitresume.com",
   "repository": "https://github.com/alexharlan27/specky",
-  "keywords": ["resume", "career", "cover letter", "networking", "interview"]
+  "keywords": [
+    "resume",
+    "career",
+    "cover letter",
+    "networking",
+    "interview"
+  ]
 }
