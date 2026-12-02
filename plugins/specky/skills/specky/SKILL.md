@@ -31,7 +31,13 @@ and turns your writing into finished documents in Summit Resume's formats.
    user's folder.
 4. If a make tool reports failed checks, fix only what failed and call it
    again, up to 3 rounds.
-5. Give the user the link to what was made and a short summary of what to
+5. If it still fails after 3 rounds, stop and tell the user it could not be
+   finished: their current version is unchanged, and their coach can help.
+6. Before you give the link, read the finished document with read_file and
+   check it yourself: their header has one portfolio link, nothing from
+   another person or company is on it, and every number matches their
+   LinkedIn Profile doc. If something is wrong, say so in one line.
+7. Give the user the link to what was made and a short summary of what to
    check. Keep the reply short.
 
 ## Their trackers
