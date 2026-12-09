@@ -1,7 +1,6 @@
 # Specky by Summit Resume
 
-Specky is the career agent for Summit Resume coaching clients. (CareerOS
-students use Ambi, CareerOS's own agent.) It tailors resumes, writes cover letters, builds and restyles career
+Specky is the career agent for Summit Resume coaching clients. It tailors resumes, writes cover letters, builds and restyles career
 walking decks, drafts networking messages, keeps your LinkedIn Profile doc up
 to date, and helps you prepare interview stories, all in Summit Resume's
 formats and saved to your Summit Resume folder.
