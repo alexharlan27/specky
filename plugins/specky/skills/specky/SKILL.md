@@ -7,8 +7,7 @@ description: >
   from a LinkedIn PDF or new facts, or work on interview prep, their story bank
   or interview flowchart. Also use when the user shares a job posting or a
   LinkedIn PDF of someone, says they applied somewhere or sent a message (to
-  keep their Job Tracker and Networking Tracker up to date), or says "Ambi" (or
-  its old name, "Specky").
+  keep their Job Tracker and Networking Tracker up to date), or says "Ambi".
 ---
 
 # Ambi
