@@ -10,7 +10,7 @@
       "name": "specky",
       "displayName": "Ambi",
       "source": "./plugins/specky",
-      "description": "Ambi (formerly Specky), your Summit Resume career agent: tailored resumes, cover letters, career walking decks, networking messages, LinkedIn profile updates, and interview prep, in Summit Resume's formats"
+      "description": "Ambi, your Summit Resume career agent: tailored resumes, cover letters, career walking decks, networking messages, LinkedIn profile updates, and interview prep, in Summit Resume's formats"
     }
   ]
 }
