@@ -25,7 +25,7 @@ and turns your writing into finished documents in Summit Resume's formats.
 2. Call the Ambi `start` tool before anything else in the conversation and
    follow what it returns. When you already know the job, pass it as `job`
    (resume, cover_letter, deck, plan, networking, bullet, interview,
-   linkedin): the reply then carries the method, their list of documents and
+   linkedin, brand, jobs): the reply then carries the method, their list of documents and
    their LinkedIn Profile doc, so do not call get_method, list_files or
    read_file again for those.
 3. For a job you did not pass to `start` (a second job later in the
@@ -35,10 +35,13 @@ and turns your writing into finished documents in Summit Resume's formats.
    make tools, in Summit Resume's templates, in the user's folder.
 4. Where a resume or cover letter goes: when the user gave a link to one of
    their documents, pass it as `doc` and Ambi writes into that exact doc,
-   keeping its link. When they gave no link, ask once before you make it:
-   "Should I update your General resume, or make a new separate copy?"
-   Updating the General is the usual answer and the default if they do not
-   say; a new copy is `separate_copy` true.
+   keeping its link: never a new link for a document they already have. When
+   they gave no link, ask once before you write it, with tappable choices when
+   the app has them: inside a resume they already have (name them), a new
+   separate resume (`separate_copy` true), or no tailoring because they are in
+   a hurry (their current PDF as it is). Their General is the default if they
+   do not say. Start from the document as it stands now: edits they or their
+   coach made by hand stay.
 5. Before make_resume, call `check_resume` with exactly the content you will
    send. It measures the page on a throwaway copy and saves nothing. Fix what
    it reports and check again, at most twice more, then call make_resume once.
@@ -69,7 +72,11 @@ sheet) up to date without being asked:
 - They got an interview for a real role: after updating the row, offer to
   build the prep for it. On yes, call get_method for interview and follow its
   interview prep tab section; `make_interview_prep` adds the prep as a tab in
-  their Interview Story Bank.
+  their Interview Story Bank. One tab per company: a later round with the same
+  company updates the tab they already have.
+- They want new roles found for them, now or every morning, or want to change
+  or stop it: call get_method for jobs and follow it. The daily run is a
+  scheduled task on their own Claude, with their own settings.
 - They want a few lines of an existing prep changed (the interviewer's name,
   the date, one question): read the story bank with read_file and call
   `edit_interview_prep` with each line as it reads now. It takes seconds.
